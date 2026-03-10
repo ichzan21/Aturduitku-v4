@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#7C3AED"/>
+  <!-- Cat face -->
+  <circle cx="50" cy="54" r="30" fill="white"/>
+  <!-- Ears -->
+  <polygon points="34,30 26,12 42,28" fill="white"/>
+  <polygon points="66,30 74,12 58,28" fill="white"/>
+  <!-- Eyes -->
+  <circle cx="40" cy="50" r="5" fill="#7C3AED"/>
+  <circle cx="60" cy="50" r="5" fill="#7C3AED"/>
+  <!-- Nose -->
+  <polygon points="50,58 46,63 54,63" fill="#7C3AED"/>
+  <!-- Mouth -->
+  <path d="M46,65 Q44,69 42,67" stroke="#7C3AED" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M54,65 Q56,69 58,67" stroke="#7C3AED" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <line x1="50" y1="61" x2="24" y2="57" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="50" y1="61" x2="24" y2="65" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="50" y1="61" x2="76" y2="57" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="50" y1="61" x2="76" y2="65" stroke="#7C3AED" stroke-width="2"/>
+</svg>
